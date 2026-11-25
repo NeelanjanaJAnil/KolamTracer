@@ -5,3 +5,5 @@ Pillow
 scikit-image
 pandas
 scipy
+torch
+networkx
